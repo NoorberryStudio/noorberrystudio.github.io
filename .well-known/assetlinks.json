@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.noorberrystudio.prepnest",
+        "sha256_cert_fingerprints": ["C0:7D:73:0D:67:FC:96:4B:A9:B0:BB:A0:A5:14:53:94:98:FE:CB:C0:E0:64:38:AA:4A:07:24:87:2F:F2:45:54"]
+      }
+    }]
